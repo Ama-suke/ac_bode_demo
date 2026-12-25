@@ -1,0 +1,18 @@
+# Local history and KiCad backups
+.history/
+*-backups/
+_autosave-*
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_pro-bak
+*.sch-bak
+*.bak
+
+# KiCad local settings, cache, and locks
+fp-info-cache
+~*.lck
+*.kicad_prl
+
+# Regenerable exports of this project
+/ac11_bode_demo.csv
+/ac11_bode_demo.pdf

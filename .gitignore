@@ -1,0 +1,7 @@
+# Local editor settings
+/.vscode/
+
+# Python caches and local virtual environment
+__pycache__/
+*.py[cod]
+/.venv/
