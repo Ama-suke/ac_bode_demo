@@ -1,0 +1,27 @@
+* CD4053B - bidirectional functional model for KiCad / ngspice
+* AC11, 5 V nominal. Pin numbers match the physical 16-pin package.
+* 1 B1, 2 B0, 3 C1, 4 C, 5 C0, 6 INH, 7 VEE, 8 VSS
+* 9 S3, 10 S2, 11 S1, 12 A0, 13 A1, 14 A, 15 B, 16 VDD
+* INH high: all open. Low: S1/S2/S3 choose A/B/C side 0 or 1.
+* Constant Ron approximation. Logic threshold halfway from VSS to VDD.
+* VEE is retained for pin compatibility. No rail clamps or supply current.
+* No charge injection, parasitic capacitance, propagation or break timing.
+.SUBCKT CD4053B 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 PARAMS: r_on=470 r_off=1e10
+Ben en 8 V={V(6,8)<0.5*V(16,8) ? 1 : 0}
+Ba aselect 8 V={V(11,8)>0.5*V(16,8) ? 1 : 0}
+Bb bselect 8 V={V(10,8)>0.5*V(16,8) ? 1 : 0}
+Bc cselect 8 V={V(9,8)>0.5*V(16,8) ? 1 : 0}
+Ba1 ag 8 V={V(en,8)*V(aselect,8)}
+Bb1 bg 8 V={V(en,8)*V(bselect,8)}
+Bc1 cg 8 V={V(en,8)*V(cselect,8)}
+BSa0 14 12 I={V(14,12)*(V(en,ag)>0.5 ? 1/r_on : 1/r_off)}
+BSa1 14 13 I={V(14,13)*(V(ag,8)>0.5 ? 1/r_on : 1/r_off)}
+BSb0 15 2 I={V(15,2)*(V(en,bg)>0.5 ? 1/r_on : 1/r_off)}
+BSb1 15 1 I={V(15,1)*(V(bg,8)>0.5 ? 1/r_on : 1/r_off)}
+BSc0 4 5 I={V(4,5)*(V(en,cg)>0.5 ? 1/r_on : 1/r_off)}
+BSc1 4 3 I={V(4,3)*(V(cg,8)>0.5 ? 1/r_on : 1/r_off)}
+* Weak references for otherwise unused sections
+Ra 14 8 1e11
+Rb 15 8 1e11
+Rc 4 8 1e11
+.ENDS CD4053B

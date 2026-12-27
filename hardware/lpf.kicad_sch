@@ -1184,7 +1184,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
 			(at 152.4 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -1343,7 +1343,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 119.38 114.808 90)
 			(hide yes)
 			(show_name no)
@@ -1402,7 +1402,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b4ef2564-0215-488b-962f-3f097864bf07")
-		(property "Reference" "C2"
+		(property "Reference" "C6"
 			(at 136.906 110.744 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1424,7 +1424,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 136.8552 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -1466,7 +1466,7 @@
 		(instances
 			(project "ac11_bode_demo"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/d5873019-8174-4692-8e40-14662ec2db05"
-					(reference "C2")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -1660,7 +1660,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 119.38 107.188 90)
 			(hide yes)
 			(show_name no)

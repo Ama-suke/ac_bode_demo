@@ -29,13 +29,13 @@
       "showGrid": true,
       "traces": [
         {
-          "color": "rgb(55, 126, 184)",
-          "signal": "V(/A1) (位相)",
+          "color": "rgb(255, 127, 0)",
+          "signal": "V(/A2) (位相)",
           "trace_type": 517
         },
         {
-          "color": "rgb(55, 126, 184)",
-          "signal": "V(/A1) (利得)",
+          "color": "rgb(255, 127, 0)",
+          "signal": "V(/A2) (利得)",
           "trace_type": 521
         }
       ]
@@ -59,8 +59,8 @@
       "showGrid": true,
       "traces": [
         {
-          "color": "rgb(228, 26, 28)",
-          "signal": "V(/A0)",
+          "color": "rgb(55, 126, 184)",
+          "signal": "V(/PID/up)",
           "trace_type": 257
         }
       ]
