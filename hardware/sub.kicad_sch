@@ -861,6 +861,28 @@
 		)
 		(uuid "f864e6f3-f71a-477d-8bac-613bcb854075")
 	)
+	(global_label "VREF_2V5"
+		(shape passive)
+		(at 100.33 58.42 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "16157797-b160-496e-8082-b0141c811735")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 100.33 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(hierarchical_label "-"
 		(shape input)
 		(at 66.04 81.28 180)
@@ -926,7 +948,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 91.44 79.502 90)
 			(hide yes)
 			(show_name no)
@@ -959,6 +981,17 @@
 				)
 			)
 		)
+		(property "digikey" "CRCW060310K0FKEA"
+			(at 91.44 81.28 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "4b118591-1f70-4dc7-af43-b3083f2b0d25")
 		)
@@ -969,86 +1002,6 @@
 			(project "ac11_bode_demo"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/919e2572-0b60-4aeb-9bc6-e13871fb1004"
 					(reference "R14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+2V5")
-		(at 100.33 58.42 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "912aa041-0fcb-42a2-aace-a3a66c0a5cde")
-		(property "Reference" "#PWR09"
-			(at 96.52 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+2V5"
-			(at 104.14 58.42 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 100.33 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 100.33 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+2V5\""
-			(at 100.33 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9db92cde-5a8b-42ee-8c6a-7f91ebfacf6c")
-		)
-		(instances
-			(project "ac11_bode_demo"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/919e2572-0b60-4aeb-9bc6-e13871fb1004"
-					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -1085,7 +1038,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 88.9 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -1152,6 +1105,17 @@
 			)
 		)
 		(property "Sim.Pins" "1=1 2=2 3=3 4=4 5=5 6=6 7=7 8=8 9=9 10=10 11=11 12=12 13=13 14=14"
+			(at 90.17 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "MCP6004T-I/SL"
 			(at 90.17 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -1245,7 +1209,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 73.66 56.642 90)
 			(hide yes)
 			(show_name no)
@@ -1269,6 +1233,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 73.66 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "CRCW060310K0FKEA"
+			(at 73.66 58.42 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1325,7 +1300,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 73.66 79.502 90)
 			(hide yes)
 			(show_name no)
@@ -1349,6 +1324,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 73.66 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "CRCW060310K0FKEA"
+			(at 73.66 81.28 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1405,7 +1391,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 91.44 56.642 90)
 			(hide yes)
 			(show_name no)
@@ -1429,6 +1415,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 91.44 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "CRCW060310K0FKEA"
+			(at 91.44 58.42 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

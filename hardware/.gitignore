@@ -14,5 +14,4 @@ fp-info-cache
 *.kicad_prl
 
 # Regenerable exports of this project
-/ac11_bode_demo.csv
-/ac11_bode_demo.pdf
+out

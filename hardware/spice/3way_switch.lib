@@ -11,3 +11,17 @@ Rcontact3 2 3 {closed > 0.5 ? 1T : 1k}
 .SUBCKT SW_LOOP 1 2 3 PARAMS: closed=0
 Bsel 2 0 V={V(3)+closed*(V(1)-V(3))}
 .ENDS SW_LOOP
+
+* DPDT wrappers: signal pole identical to the original model.
+* LED indicators are excluded from simulation; pins 4,5,6 are intentionally inert.
+.SUBCKT SW_SIM_DPDT 1 2 3 4 5 6 PARAMS: closed=0
+Rpin1 1 0 1G
+Rpin2 2 0 1G
+Rpin3 3 0 1G
+Rcontact1 2 1 {closed > 0.5 ? 1k : 1T}
+Rcontact3 2 3 {closed > 0.5 ? 1T : 1k}
+.ENDS SW_SIM_DPDT
+
+.SUBCKT SW_LOOP_DPDT 1 2 3 4 5 6 PARAMS: closed=0
+Bsel 2 0 V={V(3)+closed*(V(1)-V(3))}
+.ENDS SW_LOOP_DPDT

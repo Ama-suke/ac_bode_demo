@@ -65,7 +65,7 @@
 			)
 		)
 	)
-	(attr smd)
+	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -1.33 1.27)
@@ -530,7 +530,7 @@
 			(type default)
 		)
 		(fill no)
-		(layer "F.CrtYd")
+		(layer "F.Fab")
 		(uuid "f11026b9-0da4-488d-9a10-09c542af286f")
 	)
 	(fp_circle
@@ -914,27 +914,19 @@
 	)
 	(group ""
 		(uuid "180bf934-bb2a-4a6c-baf2-fcb30420fd64")
-		(members "ad88c1c5-d30a-40c0-b5f0-1bbd854f38d0" "e358a99f-539c-408c-bc65-e1b72adaf73f"
-			"f990ec39-060e-4c01-9142-39bd90121d48"
-		)
+		(members "ad88c1c5-d30a-40c0-b5f0-1bbd854f38d0" "e358a99f-539c-408c-bc65-e1b72adaf73f" "f990ec39-060e-4c01-9142-39bd90121d48")
 	)
 	(group ""
 		(uuid "3c0ecdcb-46e3-4b87-b4fd-51c46bbb440a")
-		(members "843b1903-11d0-49b4-9e45-7a04fd738cbe" "a53b7184-0366-4f49-a17d-bed634626606"
-			"f281d75b-c853-4438-8fd6-edf7dee39fed"
-		)
+		(members "843b1903-11d0-49b4-9e45-7a04fd738cbe" "a53b7184-0366-4f49-a17d-bed634626606" "f281d75b-c853-4438-8fd6-edf7dee39fed")
 	)
 	(group ""
 		(uuid "4116e280-612f-4a45-9a3a-f10f72101a6e")
-		(members "a311b3af-db31-41c2-b486-6437fb40af30" "a5f7c718-d67c-446e-8734-0493fc91a942"
-			"d947caae-0fd8-4b03-ad4c-e8ddfafe1e50"
-		)
+		(members "a311b3af-db31-41c2-b486-6437fb40af30" "a5f7c718-d67c-446e-8734-0493fc91a942" "d947caae-0fd8-4b03-ad4c-e8ddfafe1e50")
 	)
 	(group ""
 		(uuid "b75306c2-2c5c-4cf4-a0e5-53493fe28d34")
-		(members "71d225a6-6ef0-4384-971a-4bc92e49c264" "7eeae58a-9d23-4908-910f-4bfd3f6823d5"
-			"c9b98cbb-c584-49c1-ac7a-736b71ec7df6"
-		)
+		(members "71d225a6-6ef0-4384-971a-4bc92e49c264" "7eeae58a-9d23-4908-910f-4bfd3f6823d5" "c9b98cbb-c584-49c1-ac7a-736b71ec7df6")
 	)
 	(embedded_fonts no)
 	(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x03_P2.54mm_Vertical.step"
